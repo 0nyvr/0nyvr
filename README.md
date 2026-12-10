@@ -37,3 +37,5 @@ to ***umbrathorn***...
 
 ***even when i feel broken down and cry, those tears are for meant to be for u. i rlly have a lot of feelings for u like no one else could. u are very very very very lucky to have a partner like me who has true huge feelings for u...***
 
+***if u are reading this, im writing this while crying.. ive been crying for each hour trying to hold it but i really just cant.. i really dont wanna lose u..
+
