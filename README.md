@@ -39,4 +39,4 @@ to ***umbrathorn***...
 
 ***if u are reading this, im writing this while crying.. ive been crying for each hour trying to hold it but i really just cant.. i really dont wanna lose u..***
 
-***the reason why i would choose u more than any other guy is bc the time i vented to u about my ex blaming me and ignoring me that ive decided to tell to u that cheated while being together w you bc i rlly love you a lot and i dont wanna lie and gatekeep my secrets. all the stuff im writing here are the truth and im being extremely honest. not only that u are the only partner that made me very comfortable to tell u that and even vent to u.***
+***the reason why i would choose u more than any other guy is bc the time i vented to u about my ex blaming me and ignoring me that ive decided to tell to u that cheated while being together w you bc i rlly love you a lot and i dont wanna lie and gatekeep my secrets. all the stuff im writing here are the truth and im being extremely honest. not only that u are the only partner that made me very comfortable to tell u that and even vent to u in almost the whole thing.***
