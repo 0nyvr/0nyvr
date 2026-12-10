@@ -31,3 +31,5 @@ to ***umbrathorn***...
 
 ***I have gone too far w myself that i didnt know what I was thinking.. all bc i thought you forgot about me.. which you maybe do and already have someone else...***
 
+***what im trying to say is i love u so very very very very much and ive been always dreamed, thinking, focusing and obsessed with you for a long time even when we are apart.. im so stupid for ruining us together, its all my fault and i wouldnt blame u for it..***
+
