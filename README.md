@@ -51,7 +51,7 @@ i really love u so very very very very very much, umbra. we were meant to be tog
 
 ..maybe what caused me to be like this to ruin it is bc i never get a hug from u...  even so, im pretty sure u thought about me having a good normal life but that was 2 years ago.. ive changed.. my abandonment and jealousy issues kicked in and has been ruining my life.. i cant even apologize first which is why it made me blame u bc of this.. ive been slowly to lose my close and good friends and i really don't know how to apologize to them.. im really a terrible friend..
 
-you, my best fwiend and dark (if u still remember him) are the only ones i have that are the good and closest to me..
+you and my best fwiend and dark are the only ones i have that are the good and closest to me..
 
 ***im very very very sorry umbra.. i love u so very very very much more than anything than any one else could..***
 
