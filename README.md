@@ -44,3 +44,5 @@ the reason why i would choose u more than any other guy is bc the time i vented 
 this is also the very first time ive said sorry to u and i feel very bad... i know im a very bad person.. i really didn't know that it was my fault during that time and didn't mean to force u to apologize to me.. im so dumb..
 
 please if u are reading this.. dont leave me for someone else and forgetting about me.. please... i can treat u better way more better than anyone else could..
+
+i really love u so very very very very very much, umbra. we were meant to be together.. i always check if u are oki or not and i always care about u...
