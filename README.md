@@ -33,3 +33,5 @@ to ***umbrathorn***...
 
 ***what im trying to say is i love u so very very very very much and ive been always dreamed, thinking, focusing and obsessed with you for a long time even when we are apart.. even when i cuddle my plushie in my sleep i always thought and dream about u.. im so stupid for ruining us together, its all my fault and i wouldnt blame u for it..***
 
+***i truly have high hopes and feelings for u than no one else could. i wouldn't even pick anybody else other than u.. u were always mostly there for me like always always always mostly there for me like no one else could and u always made my day that i didnt feel left out at all..***
+
