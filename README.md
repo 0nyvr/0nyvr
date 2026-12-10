@@ -21,3 +21,13 @@
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31k2yplnqxriltbjs42hxnz5ja2y&cover_image=true&theme=novatorem&show_offline=true&background_color=ffff&interchange=false&profanity=false&hide_remaster=false&bar_color=ffffff&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
 
 ![](https://files.catbox.moe/rkoqfd.png)
+
+ 
+<div align="center">
+
+to ***umbrathorn***...
+
+***im very very sorry...***
+
+***I have gone too far w myself that i didnt know what I was thinking.. all bc i thought you forgot about me.. which you maybe do and already have someone else...***
+
