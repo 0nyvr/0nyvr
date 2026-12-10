@@ -43,6 +43,10 @@ the reason why i would choose u more than any other guy is bc the time i vented 
 
 this is also the very first time ive said sorry to u and i feel very bad... i know im a very bad person.. i really didn't know that it was my fault during that time and didn't mean to force u to apologize to me.. im so dumb..
 
+i have never realized that i have so many feelings and an obsession for someone in my entire life. i was really meant to be for u..
+
 please if u are reading this.. dont leave me for someone else and forgetting about me.. please... i can treat u better way more better than anyone else could..
 
-i really love u so very very very very very much, umbra. we were meant to be together.. i always check if u are oki or not and i always care about u...
+i really love u so very very very very very much, umbra. we were meant to be together.. i always check if u are oki or not and i always care about u (well, secretly..) and i would always try to make u happy more than just hugging u... im giving u all the attention u need..
+
+..maybe what caused me to be like this to ruin it is bc i never get a hug from u...  even so, im pretty sure u thought about me having a good normal life but that was 2 years ago.. ive changed.. my abandonment and jealousy issues kicked in and has been ruining my life.. i cant even apologize first which is why it made me blame u bc of this.. ive been slowly to lose my close and good friends and i really don't know how to apologize to them.. im really a terrible friend..
