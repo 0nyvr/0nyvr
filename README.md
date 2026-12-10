@@ -29,14 +29,14 @@ to ***umbrathorn***...
 
 ***im very very sorry...***
 
-***I have gone too far w myself that i didnt know what I was thinking.. all bc i thought you forgot about me.. which you maybe do and already have someone else...***
+I have gone too far w myself that i didnt know what I was thinking.. all bc i thought you forgot about me.. which you maybe do and already have someone else...
 
-***what im trying to say is i love u so very very very very much and ive been always dreamed, thinking, focusing and obsessed with you for a long time even when we are apart.. even when i cuddle my plushie in my sleep i always thought and dream about u.. im so stupid for ruining us together, its all my fault and i wouldnt blame u for it..***
+what im trying to say is i love u so very very very very much and ive been always dreamed, thinking, focusing and obsessed with you for a long time even when we are apart.. even when i cuddle my plushie in my sleep i always thought and dream about u.. im so stupid for ruining us together, its all my fault and i wouldnt blame u for it..
 
-***i truly have high hopes and feelings for u than no one else could. i wouldn't even pick anybody else other than u.. u were always mostly there for me like always always always mostly there for me like no one else could and u always made my day that made me feel like i didnt feel left out at all..***
+i truly have high hopes and feelings for u than no one else could. i wouldn't even pick anybody else other than u.. u were always mostly there for me like always always always mostly there for me like no one else could and u always made my day that made me feel like i didnt feel left out at all..
 
-***even when i feel broken down and cry, those tears are for meant to be for u. i rlly have a lot of feelings for u like no one else could. u are very very very very lucky to have a partner like me who has true huge feelings for u...***
+even when i feel broken down and cry, those tears are for meant to be for u. i rlly have a lot of feelings for u like no one else could. u are very very very very lucky to have a partner like me who has true huge feelings for u...
 
-***if u are reading this, im writing this while crying.. ive been crying for each hour trying to hold it but i really just cant.. i really dont wanna lose u..***
+if u are reading this, im writing this while crying.. ive been crying for each hour trying to hold it but i really just cant.. i really dont wanna lose u..
 
-***the reason why i would choose u more than any other guy is bc the time i vented to u about my ex blaming me and ignoring me that ive decided to tell to u that cheated while being together w you bc i rlly love you a lot and i dont wanna lie and gatekeep my secrets. all the stuff im writing here are the truth and im being extremely honest. not only that u are the only partner that made me very comfortable to tell u that and even vent to u in almost the whole thing.***
+the reason why i would choose u more than any other guy is bc the time i vented to u about my ex blaming me and ignoring me that ive decided to tell to u that cheated while being together w you bc i rlly love you a lot and i dont wanna lie and gatekeep my secrets. all the stuff im writing here are the truth and im being extremely honest. not only that u are the only partner that made me very comfortable to tell u that and even vent to u in almost the whole thing.
