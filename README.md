@@ -58,4 +58,4 @@ you, my best fwiend and dark (if u still remember him) are the only ones i have 
 
 
 
-isolationpsd on dc if u wanna message me.. im very very shy to message u so u should message me first.. (my rblx acc got banned if u noticed it which im trying to wait for my appeal.. I hope i get accepted bc my acc very valuable and precious to me and thats my third acc ive made so far :<)
+isolationpsd on dc if u wanna message me.. im very very shy to message u so u should message me first.. (my rblx acc got banned if u noticed it which i already made an appeal and currently waiting for the response.. I hope i get accepted bc my acc very valuable and precious to me and thats my third acc ive made so far.. and ive been getting rlly impatient for the response just bc of u bc i rlly luv and care about u so so much..)
